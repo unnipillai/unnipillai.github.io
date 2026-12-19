@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'" />
+    <!--
+      Content-Security-Policy is injected into the BUILT index.html by the
+      csp-meta Vite plugin (vite.config.js), so the production/static bundle is
+      locked down (default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; …)
+      while the dev server and the VITE_API_URL escape hatch stay usable. See
+      vite.config.js for the exact policy string.
+    -->
+    <link rel="icon" type="image/svg+xml" href="./vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="ArchCapMap — map business capabilities, architecture models and migration roadmaps. Runs entirely in your browser; your data stays on this device." />
+    <meta name="theme-color" content="#4361ee" />
+    <title>ArchCapMap</title>
+    <script type="module" crossorigin src="/archcapmap/app/assets/index-CuPx5MVy.js"></script>
+    <link rel="stylesheet" crossorigin href="/archcapmap/app/assets/index-CNiEgJol.css">
+  
+    <meta name="robots" content="noindex" />
+    <style>
+      /* Colours from the site's palette, in place of the app's blue */
+      :root:root {
+        --sidebar-bg: #292524; --sidebar-text: #e7e5e4;
+        --primary: #15803d; --primary-hover: #166534;
+        --bg: #f5f5f4; --text: #292524; --text-light: #57534e; --border: #d6d3d1;
+      }
+      .cap-map-l1-header:hover { background: #44403c !important; }
+      .cap-map-l2.selected, .arch-l2.selected { background: #f0fdf4 !important; }
+      .cap-map-l3.selected, .arch-l3.selected { background: #dcfce7 !important; }
+      .privacy-notice { background: #f0fdf4 !important; border-color: #bbf7d0 !important; }
+      .arch-l3-app-count { color: #15803d !important; }
+      .tag-pill { background: #dcfce7 !important; color: #166534 !important; }
+
+      /* The site's own menu is right above, so the way back is not needed */
+      .in-site .sidebar-external { display: none; }
+
+      /* On a phone the open sidebar left no room for the app. Show icons only. */
+      @media (max-width: 640px) {
+        .sidebar { width: 60px; }
+        .sidebar nav a { padding: 12px 9px; }
+        .sidebar nav a span, .sidebar-external span { display: none; }
+        .sidebar .logo { padding: 1.5rem 1rem; clip-path: inset(0 16px 0 0); } /* the icon, not the name */
+        .content, .content.sidebar-collapsed { margin-left: 60px; padding: 16px; }
+      }
+    </style>
+  </head>
+  <body>
+    <div id="root"></div>
+    <noscript>
+      ArchCapMap requires JavaScript to run. Please enable JavaScript in your browser to use this application.
+    </noscript>
+  </body>
+</html>

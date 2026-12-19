@@ -1,0 +1,27 @@
+# Unni Pillai
+
+> Unni Pillai writes about AI, data and technology, and why change is hard inside large organizations.
+
+## Capability-First & Outcome-Driven Enterprise Roadmaps
+
+- [Series overview and key ideas](https://unnipillai.com/series/enterprise-roadmaps/): A three-part series on building enterprise roadmaps from business capabilities: why IT-first roadmaps fail, how to assess and decide, and two simulations.
+- [Capability-First & Outcome-Driven Enterprise Roadmaps (1/3): Why Most Enterprise Roadmaps Fail Before They Start](https://unnipillai.com/blog/roadmaps-1-why-roadmaps-fail/): Most enterprise roadmaps start with technology and work backwards to justify it. That's the trap, instead we need to start with business capabilities.
+- [The Assessment Blueprint: From Capability Gaps to Transformation Actions](https://unnipillai.com/blog/roadmaps-2-the-blueprint/): A practical methodology for assessing capability gaps and mapping those to concrete transformation actions.
+- [Capability-First & Outcome-Driven Enterprise Roadmaps (3/3): Banking and Insurance Simulations](https://unnipillai.com/blog/roadmaps-3-industry-simulations/): Methodology only matters if it survives contact with reality. Two simulations in banking and insurance take the capability-first roadmap from framework to execution.
+
+## Platform Engineering as a Product
+
+- [Series overview and key ideas](https://unnipillai.com/series/platform-engineering/): A three-part series on running an internal developer platform as a product: why it matters, the 5-layer architecture and governance, and how to build it.
+- [Platform Engineering as a Product (1/3): Why It Matters (and Why Most Get It Wrong)](https://unnipillai.com/blog/platform-eng-1-why-it-matters/): Most organizations treat platform engineering as a tooling initiative. It's a strategic capability that changes how developers build, deploy, and operate software.
+- [Platform Engineering as a Product (2/3): Architecture, Operating Model, and Governance](https://unnipillai.com/blog/platform-eng-2-architecture-and-governance/): A deep dive into the 5-layer platform architecture, the operating model that makes 'you build it, you run it' work, and governance-as-code that embeds compliance without blocking developers.
+- [Platform Engineering as a Product (3/3): The Maturity Roadmap and Tech Stack](https://unnipillai.com/blog/platform-eng-3-roadmap-and-stack/): A phased approach to building an internal developer platform, from bootstrap MVP to autonomous, AI-assisted maturity, with tech stack recommendations for each layer.
+
+## Other posts since 2024
+
+- [Insights from Amazon Science: Smarter Experimentation (Beyond your typical A/B Testing)](https://unnipillai.com/blog/insights-from-amazon-science-smarter/): When compliance or self-selection bias rules out A/B testing, adaptive experimentation with instrumental variables offers a smarter, regulation-safe alternative.
+- [Beyond Lift and Shift: Unlocking The True Potential of Cloud Through Modernization](https://unnipillai.com/blog/beyond-lift-and-shift-unlocking-the/): Lift and shift gets you to the cloud, but it won't unlock its value. A practical framework for cloud-native modernization, FinOps, and sustainable transformation.
+
+## More
+
+- [About Unni Pillai](https://unnipillai.com/about/)
+- [All posts since 2008](https://unnipillai.com/blog/)
