@@ -3,11 +3,11 @@
       function gtag(){dataLayer.push(arguments);}
       gtag('js', new Date());
       gtag('config', 'G-G0HTZBDK7E');
-    </script><link rel="stylesheet" href="/_astro/_slug_.CXveeEKV.css"></head> <body> <header> <div class="container"> <div class="header-inner"> <a href="/" class="site-name">unni@dropzone:~$</a> <nav> <a href="/blog/" aria-current="page">
+    </script><link rel="stylesheet" href="/_astro/_slug_.CKH2rSPo.css"></head> <body> <header> <div class="container"> <div class="header-inner"> <a href="/" class="site-name">unni@dropzone:~$</a> <nav> <a href="/blog/" aria-current="page">
 Blog
 </a> <a href="/about/">
 About
-</a> <details class="nav-menu"> <summary>Tools</summary> <ul> <li> <a href="/archcapmap/">ArchCapMap</a> </li> </ul> </details> </nav> </div> </div> </header> <main>  <div class="container--prose"> <a href="/blog/" class="back-link">← All posts</a> <article> <header class="post-header"> <h1>Infinite loop in hasmap.put caused high CPU usage stuck threads</h1> <p class="post-subtitle">When HashMap.put spins forever and burns your CPU</p> <div class="author-section"> <img src="/avatar.webp" alt="Unni Pillai" class="author-avatar" width="40" height="40" onerror="this.src='/avatar.svg';"> <div class="author-avatar-fallback" style="display:none">UP</div> <div class="author-info"> <span class="author-name">Unni Pillai</span> <time class="author-date" datetime="2009-12-07T00:00:00.000Z">December 7, 2009</time>  <span class="reading-time"> · 1 min read</span> </div> </div> </header> <div class="prose">  <p><strong>Issue:</strong></p>
+</a> <details class="nav-menu"> <summary>Tools</summary> <ul> <li> <a href="/archcapmap/">ArchCapMap</a> </li> </ul> </details> </nav> </div> </div> </header> <main>  <div class="container--prose"> <a href="/blog/" class="back-link">← All posts</a> <article> <header class="post-header"> <h1>Infinite loop in hasmap.put caused high CPU usage stuck threads</h1> <p class="post-subtitle">When HashMap.put spins forever and burns your CPU</p> <div class="author-section"> <img src="/avatar.webp" alt="Unni Pillai" class="author-avatar" width="40" height="40" onerror="this.src='/avatar.svg';"> <div class="author-avatar-fallback" style="display:none">UP</div> <div class="author-info"> <span class="author-name">Unni Pillai</span> <time class="author-date" datetime="2009-12-07T00:00:00.000Z">December 7, 2009</time>  <span class="reading-time"> · 1 min read</span> </div> </div>  </header> <div class="prose">  <p><strong>Issue:</strong></p>
 <p>Weblogic threads going into a hang/ locked / stuck state with the following stack trace in thread dumps:</p>
 <p>at java/util/HashMap.put(HashMap.java:1657)[optimized]</p>
 <p>at java/util/HashSet.add(HashSet.java:194)[inlined]</p>
